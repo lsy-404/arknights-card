@@ -26,4 +26,4 @@
 
 ## 许可
 
-本仓库原创程序代码采用 MIT 许可；游戏素材、参考版式及第三方库分别依其权利人与原许可，详见 [LICENSE](LICENSE) 和素材清单。Arimo 与 Noto Sans SC 字体采用 SIL Open Font License 1.1，见 [字体来源](web/fonts/README.md)。
+本仓库原创程序代码采用 MIT NC 许可；游戏素材、参考版式及第三方库分别依其权利人与原许可，详见 [LICENSE](LICENSE) 和素材清单。Arimo 与 Noto Sans SC 字体采用 SIL Open Font License 1.1，见 [字体来源](web/fonts/README.md)。
